@@ -1,3 +1,4 @@
+# Entry: pain to outcome, minus the hated cost. Deterministic; writes /output/entry.txt.
 import os
 
 PARTS = ['Formula:', 'Quick', 'idea:', '[pain', 'point]', 'to', '[outcome]', 'without', '[hated', 'cost]\nExample:', 'Quick', 'idea:', 'churn', 'emails', 'to', '12', 'saved', 'accounts', 'monthly', 'without', 'extra', 'headcount']
