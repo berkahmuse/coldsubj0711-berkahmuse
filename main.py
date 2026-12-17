@@ -6,8 +6,8 @@ PARTS = ['Formula:', 'Quick', 'idea:', '[pain', 'point]', 'to', '[outcome]', 'wi
 
 
 def render() -> str:
-    text = " ".join(PARTS)
-    return text.strip()
+    joined = " ".join(PARTS)
+    return joined.strip(" ")
 
 
 if __name__ == "__main__":
